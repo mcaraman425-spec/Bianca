@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(120deg, #050a30, #000814);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    font-size: 80px;
+    color: #4da3ff;
+}
+
+p {
+    font-size: 22px;
+    color: #cfd9ff;
+}
